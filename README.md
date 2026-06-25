@@ -29,4 +29,4 @@ Guru Nanak Dev University, Amritsar
 Connect With Me
 
 - GitHub: https://github.com/kannupriya0
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn: https://www.linkedin.com/in/kannu-priya-8aa430220?utm_source=share_via&utm_content=profile&utm_medium=member_android
