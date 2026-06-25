@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm KANNUPRIYA 👋
 
-<!--
-**kannupriya0/kannupriya0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate from Guru Nanak Dev University, Amritsar
 
-Here are some ideas to get you started:
+I am an MCA graduate with an interest in building practical web-based applications and continuously improving my technical skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+
+AI Resume Builder
+
+A Django-based web application that allows users to create, customize, and generate professional resumes through an interactive interface.
+
+Academic Assistant
+
+An academic management application designed to assist students and institutions with academic information, user management, and AI-assisted query handling.
+
+Current Focus
+
+- Improving my project portfolio
+- Learning modern web development practices
+- Building real-world applications
+- Exploring opportunities in software and web development
+
+Education
+
+Master of Computer Applications (MCA)
+Guru Nanak Dev University, Amritsar
+
+Connect With Me
+
+- GitHub: https://github.com/kannupriya0
+- LinkedIn: Add your LinkedIn profile link here
